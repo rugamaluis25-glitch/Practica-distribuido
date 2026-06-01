@@ -1,0 +1,6 @@
+@Practica_distribuido_HostAddress = http://localhost:5173
+
+GET {{Practica_distribuido_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
